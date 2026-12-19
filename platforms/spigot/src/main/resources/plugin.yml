@@ -1,6 +1,0 @@
-name: SkyUtils
-main: net.codersky.skyutils.spigot.SkyUtilsSpigot
-author: xDec0de_
-api-version: 1.13
-version: ${version}
-description: ${project.description}
